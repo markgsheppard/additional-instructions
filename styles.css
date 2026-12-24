@@ -7,5 +7,8 @@ h1{font-weight:700;font-size:2rem;letter-spacing:-.02em;margin:0 0 .5rem}
 h2{font-size:1.05rem;font-weight:700;margin:2rem 0 .5rem;padding-top:1rem;border-top:1px solid #ddd}
 ul{margin:0;padding-left:1.2rem}
 li{margin:.3rem 0}
-[data-k]{display:none}
 .foot{margin-top:3rem;font-size:.8rem;color:#888}
+
+/* print layout notes */
+@media screen{li.note{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}}
+@media print{li.note{display:none}}
